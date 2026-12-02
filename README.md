@@ -10,8 +10,8 @@
 - ...
 
 #### 🎓 Direction of the research:
-- Hyperspectral Reconstruction
-- Hyperspectral Super-Resolution
+- Hyperspectral Image Reconstruction
+- Hyperspectral Image Super-Resolution
 - Image Fusion
 
 #### 🚩 Publications:
